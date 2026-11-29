@@ -10,7 +10,7 @@ Before the Vibes is a small archive of C coursework from 2013 and 2014. The READ
 
 The four individual files cover Roman numerals, strings, structs, and an unfinished word-search generator. A separate redacted folder holds group assignments. The public repo includes an assessment, provenance notes, checksums, and an empty place for any later reconstruction. It's a labeled box in a garage, except the box has hashes and the garage is full of `scanf` calls.
 
-The key fact needs to stay in its exact lane. The word search was a group final project. Steven reports that he built the finished version on his own in 2014, much of it in a text editor at work and debugged at home. The finished version hasn't been recovered. The only surviving code is an unfinished snapshot from February 6, 2014, sent with the note "This is what I got so far." That snapshot hangs. The repo says all of this plainly in its [README](https://github.com/stevenammer/before-the-vibes/blob/7ca42554bf6a4c9abb598fd1e2534fba0f55e83a/README.md).
+The key fact needs to stay in its exact lane. The word search was a group final project. Steven reports that he built the finished version on his own in 2014, much of it in a text editor at work and debugged at home. The finished version hasn't been recovered. The only copy found in Steven’s documented search is an unfinished snapshot from February 6, 2014, sent with the note "This is what I got so far." That snapshot hangs. The repo says all of this plainly in its [README](https://github.com/stevenammer/before-the-vibes/blob/7ca42554bf6a4c9abb598fd1e2534fba0f55e83a/README.md).
 
 That distinction is the spine of the project. The reported memory may be true. The public archive can't prove the finished version existed or worked. It can prove that a rough draft survives. A lot of people would sand this down until it sounded like a clean origin story. This repo leaves the splinters in.
 
@@ -53,6 +53,12 @@ Here are some early files. Some work. Some fail. Some are group work. A finished
 The transferable payoff is simple. Preserve provenance. Label reconstruction. Separate what source files show from what a person remembers. Keep other people's names and credit out of public storytelling unless the record supports it. And when a thing is embarrassing, consider leaving it intact. The embarrassment may be the most trustworthy part.
 
 You can see a beginner trying things, finishing some small programs, and leaving enough artifacts for a later reader to see the real climb. The code has no vibes. It has braces, buffer overflows, and receipts. That's plenty.
+
+## Why the repair gets a different folder
+
+The design decision in 2026 was what to preserve and how to label it. Keep individual originals byte for byte against the recovered archive. Put redacted group copies beside a separate change record. Put any later repairs in the reconstruction area with their own dates. A future reader can then decide which era produced the ugly bit of C they're looking at.
+
+Checksums make that decision inspectable. The four originals and four redacted group copies matched their published manifests in the Nov 29 check for this edition. The source still traces to a recovered archive and the author's account of the mail. The checksum answers whether these bytes match that record. To answer who wrote a line, you'd need an entirely different piece of evidence, possibly from someone who remembers a room nobody wants to go back to. [Provenance and preservation rule](https://github.com/stevenammer/before-the-vibes/blob/7ca42554bf6a4c9abb598fd1e2534fba0f55e83a/PROVENANCE.md)
 
 ## Receipts
 
