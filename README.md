@@ -1,5 +1,7 @@
 # Before the vibes
 
+Read the [project field guide](FIELD_GUIDE.md) for the build story, the failures, and the source receipts.
+
 > **Still missing: the finished word search.** It was our group's final project, and I built the finished version on my own in 2014, writing much of it in a text editor at work and debugging it at home. I searched my mailbox and my computers in November 2026. The only copy I can find is the unfinished snapshot from February 6, 2014, which is in this repo and does not work. The ending of that project is missing. If it turns up, it will be added with its source and date.
 
 C coursework from two intro courses I took in 2013 and 2014. This archive includes my individual assignments and shared group projects, bugs included.
