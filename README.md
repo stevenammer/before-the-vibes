@@ -1,6 +1,6 @@
 # Before the vibes
 
-Read the [project field guide](FIELD_GUIDE.md) for the build story, the failures, and the source receipts.
+New here? The [field guide](FIELD_GUIDE.md) tells the story in plain English: what I built, what broke, and where to check me.
 
 > **Still missing: the finished word search.** It was our group's final project, and I built the finished version on my own in 2014, writing much of it in a text editor at work and debugging it at home. I searched my mailbox and my computers in November 2026. The only copy I can find is the unfinished snapshot from February 6, 2014, which is in this repo and does not work. The ending of that project is missing. If it turns up, it will be added with its source and date.
 
@@ -56,3 +56,7 @@ Names and assignment details are removed from those files. `group-work-names-red
 ## License
 
 The four files in `originals/` are MIT licensed. The group files are shown for reference and carry no license.
+
+## More of my work
+
+This is one of ten public projects. The [field guide to my profile](https://github.com/stevenammer/stevenammer/blob/main/FIELD_GUIDE.md) shows how they fit together.
